@@ -202,7 +202,7 @@ def curve_edge_summary(analysis: pd.DataFrame) -> pd.DataFrame:
             {
                 "Algoritma": algo,
                 "Parametre": label,
-                "Aralık": f'{part["Değer"].iloc[0]} … {part["Değer"].iloc[-1]}',
+                "Aralık": f'{part["Değer"].iloc[0]} - {part["Değer"].iloc[-1]}',
                 "Seçilen değer": chosen["Değer"].iloc[0] if len(chosen) else "-",
                 "Seçilenin CV F1": float(chosen["CV F1"].iloc[0]) if len(chosen) else np.nan,
                 "Eğrinin tepesi": best["Değer"],
