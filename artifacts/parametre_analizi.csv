@@ -1,0 +1,97 @@
+Algoritma,Koşul,Parametre,Değer,CV F1,CV F1 std,Eğitim F1,Seçilen
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),0.001,0.0211,0.0421,0.0236,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),0.003,0.1709,0.0562,0.1851,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),0.01,0.3278,0.0453,0.3299,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),0.03,0.3846,0.0412,0.4007,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),0.1,0.4759,0.0223,0.4772,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),0.3,0.4895,0.0372,0.4944,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),1,0.485,0.0465,0.4995,True
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),3,0.4807,0.0408,0.494,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),10,0.477,0.0459,0.4902,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),30,0.4794,0.0434,0.4892,False
+Lojistik Regresyon,Fiziksel + SMOTE,C (ceza katsayısının tersi),100,0.4776,0.0446,0.4888,False
+Lojistik Regresyon,Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.05,0.4424,0.0433,0.439,False
+Lojistik Regresyon,Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.1,0.485,0.0465,0.4995,True
+Lojistik Regresyon,Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.25,0.4296,0.0111,0.4347,False
+Lojistik Regresyon,Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.5,0.3484,0.0177,0.3566,False
+Lojistik Regresyon,Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.75,0.3016,0.0151,0.3102,False
+Lojistik Regresyon,Fiziksel + SMOTE,SMOTE oranı (arıza / normal),1,0.2717,0.0091,0.2794,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),0.1,0.6318,0.0597,0.6523,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),0.3,0.6615,0.0378,0.7033,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),1,0.7048,0.0262,0.7551,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),3,0.7213,0.0094,0.7936,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),10,0.7239,0.026,0.8376,True
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),30,0.7164,0.0353,0.8707,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),100,0.7084,0.0176,0.907,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,C (hata cezası),300,0.6949,0.0163,0.9308,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),0.01,0.6522,0.024,0.6713,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),0.02,0.674,0.0372,0.7043,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),0.05,0.7153,0.0212,0.773,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),0.1,0.7211,0.025,0.8353,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),scale (0.11),0.7239,0.026,0.8376,True
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),0.2,0.6993,0.0253,0.8957,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),0.5,0.6079,0.0554,0.9537,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,gamma (eğrilik),1,0.5077,0.0506,0.9842,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.05,0.7247,0.017,0.8461,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.1,0.7239,0.026,0.8376,True
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.25,0.6633,0.023,0.7775,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.5,0.6178,0.023,0.7102,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.75,0.5838,0.0182,0.6744,False
+SVC (RBF Çekirdeği),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),1,0.5617,0.0185,0.647,False
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.01,0.8232,0.0251,0.8758,False
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.02,0.8607,0.0265,0.8992,False
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.05,0.8623,0.0326,0.9353,True
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.1,0.8609,0.0406,0.9485,False
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.2,0.8616,0.0354,0.9647,False
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.3,0.8626,0.0313,0.9808,False
+HistGradientBoosting,Fiziksel,learning_rate (öğrenme hızı),0.5,0.5355,0.1362,0.6319,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),3,0.8338,0.0332,0.8571,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),5,0.8628,0.0259,0.8812,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),7,0.8584,0.026,0.891,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),10,0.86,0.0323,0.9045,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),15,0.8623,0.0326,0.9353,True
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),20,0.8657,0.0317,0.9675,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),31,0.8552,0.0306,0.987,False
+HistGradientBoosting,Fiziksel,max_leaf_nodes (yaprak sayısı),63,0.8523,0.0295,0.9851,False
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),25,0.8229,0.032,0.8652,False
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),50,0.8461,0.0368,0.896,False
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),100,0.8645,0.0348,0.9283,False
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),150,0.8623,0.0326,0.9353,True
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),200,0.8623,0.0326,0.9353,False
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),300,0.8623,0.0326,0.9353,False
+HistGradientBoosting,Fiziksel,max_iter (ağaç sayısı üst sınırı),500,0.8623,0.0326,0.9353,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,(16),0.6531,0.0652,0.7137,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,(32),0.6482,0.0417,0.6989,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,(64),0.685,0.0383,0.768,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,"(64, 32)",0.7129,0.0416,0.8371,True
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,"(100, 50)",0.6859,0.0387,0.8706,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,"(128, 64)",0.6847,0.0542,0.8264,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,gizli katmanlar,"(256, 128)",0.7267,0.0461,0.8589,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),1e-05,0.7109,0.0405,0.8325,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),0.0001,0.6891,0.0364,0.8267,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),0.001,0.6939,0.0534,0.845,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),0.01,0.7129,0.0416,0.8371,True
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),0.03,0.7226,0.0329,0.828,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),0.1,0.7123,0.0226,0.7982,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),0.3,0.6824,0.0469,0.7449,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,alpha (L2 cezası),1,0.6692,0.0356,0.6904,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.0005,0.6786,0.0227,0.7612,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.001,0.6853,0.0273,0.7967,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.002,0.6899,0.0451,0.7995,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.005,0.7129,0.0416,0.8371,True
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.01,0.7171,0.0121,0.848,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.02,0.7142,0.059,0.8504,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,learning_rate_init (öğrenme hızı),0.05,0.6888,0.0177,0.8161,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),5,0.5959,0.0671,0.6525,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),10,0.6515,0.0498,0.7202,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),25,0.7144,0.0299,0.8132,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),50,0.7129,0.0416,0.8371,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),100,0.7129,0.0416,0.8371,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),200,0.7129,0.0416,0.8371,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,max_iter (epok sayısı),500,0.7129,0.0416,0.8371,True
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.05,0.7035,0.0348,0.7745,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.1,0.7129,0.0416,0.8371,True
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.25,0.6684,0.0598,0.811,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.5,0.6457,0.0459,0.8369,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),0.75,0.6436,0.0378,0.8163,False
+Yapay Sinir Ağı (MLP),Fiziksel + SMOTE,SMOTE oranı (arıza / normal),1,0.6505,0.0421,0.8079,False
