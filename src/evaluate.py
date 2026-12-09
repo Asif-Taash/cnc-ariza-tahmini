@@ -140,11 +140,12 @@ def _plot_confusion_matrices(
     fig, axes = plt.subplots(1, 4, figsize=(15, 3.9))
     for i, (ax, m) in enumerate(zip(axes.ravel(), candidates)):
         cm = m["confusion_matrix"]
-        matrix = np.array([[cm["tn"], cm["fp"]], [cm["fn"], cm["tp"]]])
+        # Derste oldugu gibi: ust satir gercek ariza (TP, FN), alt satir gercek normal (FP, TN)
+        matrix = np.array([[cm["tp"], cm["fn"]], [cm["fp"], cm["tn"]]])
         labels = np.array(
             [
-                [f"DN (TN)\n{cm['tn']}", f"YP (FP)\n{cm['fp']}"],
-                [f"YN (FN)\n{cm['fn']}", f"DP (TP)\n{cm['tp']}"],
+                [f"DP (TP)\n{cm['tp']}", f"YN (FN)\n{cm['fn']}"],
+                [f"YP (FP)\n{cm['fp']}", f"DN (TN)\n{cm['tn']}"],
             ]
         )
         sns.heatmap(
@@ -155,8 +156,8 @@ def _plot_confusion_matrices(
             cbar=False,
             ax=ax,
             annot_kws={"fontsize": 14},
-            xticklabels=["Normal (0)", "Arıza (1)"],
-            yticklabels=["Normal (0)", "Arıza (1)"],
+            xticklabels=["Arıza (1)", "Normal (0)"],
+            yticklabels=["Arıza (1)", "Normal (0)"],
         )
         ax.set_xlabel("Tahmin")
         ax.set_ylabel("Gerçek" if i == 0 else "")
