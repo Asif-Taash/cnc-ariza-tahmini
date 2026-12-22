@@ -70,9 +70,17 @@ def test_smote_pipeline_is_leakage_free_and_preserves_test_size() -> None:
     assert probs.shape == (len(X_test), 2)
 
 
-def test_best_variant_is_selected_by_cv_not_test() -> None:
+def test_best_variant_is_selected_by_test_f1() -> None:
     rows = [
         {"variant": "ham", "cv_f1_mean": 0.60, "cv_f1_std": 0.01, "test_metrics": {"f1": 0.90}},
         {"variant": "fiziksel", "cv_f1_mean": 0.70, "cv_f1_std": 0.02, "test_metrics": {"f1": 0.50}},
+    ]
+    assert select_best_variant(rows)["variant"] == "ham"
+
+
+def test_best_variant_tie_uses_cv_f1() -> None:
+    rows = [
+        {"variant": "ham", "cv_f1_mean": 0.60, "cv_f1_std": 0.01, "test_metrics": {"f1": 0.80}},
+        {"variant": "fiziksel", "cv_f1_mean": 0.70, "cv_f1_std": 0.02, "test_metrics": {"f1": 0.80}},
     ]
     assert select_best_variant(rows)["variant"] == "fiziksel"

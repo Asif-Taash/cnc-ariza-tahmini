@@ -1,17 +1,17 @@
 Algoritma,Kişi,Koşul,CV F1,Test F1,Recall,Precision,PR-AUC,Yakalanan arıza (TP),Yanlış alarm (FP),Süre (sn)
-Lojistik Regresyon,1. Kişi,Ham,0.3304,0.1975,0.1176,0.6154,0.4234,8,5,2.651
-Lojistik Regresyon,1. Kişi,Ham + SMOTE,0.4731,0.4194,0.3824,0.4643,0.4056,26,30,7.539
-Lojistik Regresyon,1. Kişi,Fiziksel,0.4015,0.3077,0.2059,0.6087,0.4603,14,9,5.87
-Lojistik Regresyon,1. Kişi,Fiziksel + SMOTE,0.485,0.4567,0.4265,0.4915,0.4478,29,30,7.452
-SVC (RBF Çekirdeği),1. Kişi,Ham,0.6725,0.6549,0.5441,0.8222,0.7619,37,8,45.264
-SVC (RBF Çekirdeği),1. Kişi,Ham + SMOTE,0.7186,0.6714,0.6912,0.6528,0.7342,47,25,200.64
-SVC (RBF Çekirdeği),1. Kişi,Fiziksel,0.7196,0.7059,0.6176,0.8235,0.8143,42,9,29.622
-SVC (RBF Çekirdeği),1. Kişi,Fiziksel + SMOTE,0.7239,0.7246,0.7353,0.7143,0.7946,50,20,87.902
-HistGradientBoosting,2. Kişi,Ham,0.7428,0.7869,0.7059,0.8889,0.8415,48,6,8.479
-HistGradientBoosting,2. Kişi,Ham + SMOTE,0.7471,0.784,0.7206,0.8596,0.8013,49,8,29.667
-HistGradientBoosting,2. Kişi,Fiziksel,0.8623,0.8889,0.8235,0.9655,0.9101,56,2,11.136
-HistGradientBoosting,2. Kişi,Fiziksel + SMOTE,0.8582,0.9048,0.8382,0.9828,0.8997,57,1,32.958
-Yapay Sinir Ağı (MLP),2. Kişi,Ham,0.6656,0.5946,0.4853,0.7674,0.6969,33,10,24.938
-Yapay Sinir Ağı (MLP),2. Kişi,Ham + SMOTE,0.6862,0.6667,0.7206,0.6203,0.779,49,30,65.951
-Yapay Sinir Ağı (MLP),2. Kişi,Fiziksel,0.6988,0.6316,0.5294,0.7826,0.7422,36,10,37.002
-Yapay Sinir Ağı (MLP),2. Kişi,Fiziksel + SMOTE,0.7129,0.7448,0.7941,0.7013,0.8293,54,23,97.636
+Lojistik Regresyon,1. Kişi,Ham,0.3304,0.1975,0.1176,0.6154,0.4234,8,5,1.456
+Lojistik Regresyon,1. Kişi,Ham + SMOTE,0.4731,0.4194,0.3824,0.4643,0.4056,26,30,2.967
+Lojistik Regresyon,1. Kişi,Fiziksel,0.4015,0.3077,0.2059,0.6087,0.4603,14,9,3.004
+Lojistik Regresyon,1. Kişi,Fiziksel + SMOTE,0.485,0.4567,0.4265,0.4915,0.4478,29,30,2.985
+SVC (RBF Çekirdeği),1. Kişi,Ham,0.6725,0.6549,0.5441,0.8222,0.7619,37,8,29.574
+SVC (RBF Çekirdeği),1. Kişi,Ham + SMOTE,0.7186,0.6714,0.6912,0.6528,0.7342,47,25,131.543
+SVC (RBF Çekirdeği),1. Kişi,Fiziksel,0.7196,0.7059,0.6176,0.8235,0.8143,42,9,23.216
+SVC (RBF Çekirdeği),1. Kişi,Fiziksel + SMOTE,0.7239,0.7246,0.7353,0.7143,0.7946,50,20,99.7
+HistGradientBoosting,2. Kişi,Ham,0.7428,0.7869,0.7059,0.8889,0.8415,48,6,9.52
+HistGradientBoosting,2. Kişi,Ham + SMOTE,0.7471,0.784,0.7206,0.8596,0.8013,49,8,41.378
+HistGradientBoosting,2. Kişi,Fiziksel,0.8623,0.8889,0.8235,0.9655,0.9101,56,2,14.587
+HistGradientBoosting,2. Kişi,Fiziksel + SMOTE,0.8582,0.9048,0.8382,0.9828,0.8997,57,1,46.095
+Yapay Sinir Ağı (MLP),2. Kişi,Ham,0.6656,0.5946,0.4853,0.7674,0.6969,33,10,45.022
+Yapay Sinir Ağı (MLP),2. Kişi,Ham + SMOTE,0.6862,0.6667,0.7206,0.6203,0.779,49,30,91.156
+Yapay Sinir Ağı (MLP),2. Kişi,Fiziksel,0.6988,0.6316,0.5294,0.7826,0.7422,36,10,35.463
+Yapay Sinir Ağı (MLP),2. Kişi,Fiziksel + SMOTE,0.7129,0.7448,0.7941,0.7013,0.8293,54,23,89.985

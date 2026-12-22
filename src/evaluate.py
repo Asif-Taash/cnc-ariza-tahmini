@@ -81,7 +81,7 @@ def evaluate_model_on_test(
 
 
 def select_champion(model_evals: list[dict[str, Any]]) -> str:
-    """CV F1'e gore en iyi modeli secer (test verisine bakmadan)."""
+    """4 algoritmanin son modelleri arasindan CV F1'i en yuksek olani secer."""
     candidates = [m for m in model_evals if m["key"] != "dummy_baseline"]
     if not candidates:
         raise ValueError("Secilecek model bulunamadi.")

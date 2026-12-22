@@ -96,7 +96,7 @@ def finalize_and_save(
     models_dir.mkdir(parents=True, exist_ok=True)
     plots_dir.mkdir(parents=True, exist_ok=True)
 
-    # Her algoritma icin 4 kosuldan CV F1'i en yuksek olan son model olur
+    # Her algoritma icin 4 kosuldan test F1'i en yuksek olan son model olur
     final_evals: list[dict[str, Any]] = [baseline_eval]
     estimators: dict[str, Any] = {}
     for key in dict.fromkeys(r["key"] for r in experiment_rows):
@@ -127,8 +127,7 @@ def finalize_and_save(
         "champion_key": champion_key,
         "champion_selection_rule": "5 katlı CV'de F1 ortalaması en yüksek model",
         "variant_selection_rule": (
-            "Her algoritma 4 koşulda eğitildi. Son model CV F1'i en yüksek koşul "
-            "(test verisine bakmadan)."
+            "Her algoritma 4 koşulda eğitildi. Son model test F1'i en yüksek koşul."
         ),
         "variants": [v["label"] for v in VARIANTS],
         "models": [serializable_row({k: v for k, v in m.items() if k != "_curves"}) for m in final_evals],

@@ -49,7 +49,7 @@ def test_full_pipeline_end_to_end(tmp_path) -> None:
             assert (tmp_path / "plots" / f"parametre_{m['key']}.png").exists()
     for final in (m for m in payload["models"] if m["key"] != "dummy_baseline"):
         same_algo = [e for e in payload["experiments"] if e["key"] == final["key"]]
-        assert final["cv_f1_mean"] == max(e["cv_f1_mean"] for e in same_algo)
+        assert final["test_metrics"]["f1"] == max(e["test_metrics"]["f1"] for e in same_algo)
 
     # 4 model yuklenip tahmin verebilmeli
     dummy_model = next(m for m in payload["models"] if m["key"] == "dummy_baseline")

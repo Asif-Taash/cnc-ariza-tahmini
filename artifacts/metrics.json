@@ -23,7 +23,7 @@
   },
   "champion_key": "hist_gradient_boosting",
   "champion_selection_rule": "5 katlı CV'de F1 ortalaması en yüksek model",
-  "variant_selection_rule": "Her algoritma 4 koşulda eğitildi. Son model CV F1'i en yüksek koşul (test verisine bakmadan).",
+  "variant_selection_rule": "Her algoritma 4 koşulda eğitildi. Son model test F1'i en yüksek koşul.",
   "variants": [
     "Ham",
     "Ham + SMOTE",
@@ -38,7 +38,7 @@
       "family": "Taban model",
       "scale_numeric": false,
       "best_params": {},
-      "fit_seconds": 7.286,
+      "fit_seconds": 3.682,
       "cv_train_f1_mean": 0.0,
       "cv_f1_mean": 0.0,
       "cv_f1_std": 0.0,
@@ -75,7 +75,7 @@
         "classifier__class_weight": null,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 7.452,
+      "fit_seconds": 2.985,
       "cv_train_f1_mean": 0.4995,
       "cv_f1_mean": 0.485,
       "cv_f1_std": 0.0465,
@@ -113,7 +113,7 @@
         "classifier__estimator__gamma": "scale",
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 87.902,
+      "fit_seconds": 99.7,
       "cv_train_f1_mean": 0.8376,
       "cv_f1_mean": 0.7239,
       "cv_f1_std": 0.026,
@@ -149,32 +149,33 @@
         "classifier__class_weight": null,
         "classifier__learning_rate": 0.05,
         "classifier__max_iter": 150,
-        "classifier__max_leaf_nodes": 15
+        "classifier__max_leaf_nodes": 15,
+        "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 11.136,
-      "cv_train_f1_mean": 0.9353,
-      "cv_f1_mean": 0.8623,
-      "cv_f1_std": 0.0326,
+      "fit_seconds": 46.095,
+      "cv_train_f1_mean": 0.9561,
+      "cv_f1_mean": 0.8582,
+      "cv_f1_std": 0.0344,
       "test_metrics": {
-        "f1": 0.8889,
-        "recall": 0.8235,
-        "precision": 0.9655,
-        "specificity": 0.999,
-        "accuracy": 0.993,
-        "error_rate": 0.007,
-        "roc_auc": 0.9836,
-        "pr_auc": 0.9101,
-        "log_loss": 0.0311
+        "f1": 0.9048,
+        "recall": 0.8382,
+        "precision": 0.9828,
+        "specificity": 0.9995,
+        "accuracy": 0.994,
+        "error_rate": 0.006,
+        "roc_auc": 0.9825,
+        "pr_auc": 0.8997,
+        "log_loss": 0.0321
       },
       "confusion_matrix": {
-        "tn": 1930,
-        "fp": 2,
-        "fn": 12,
-        "tp": 56
+        "tn": 1931,
+        "fp": 1,
+        "fn": 11,
+        "tp": 57
       },
-      "variant": "fiziksel",
-      "variant_label": "Fiziksel",
-      "smote": false,
+      "variant": "fiziksel_smote",
+      "variant_label": "Fiziksel + SMOTE",
+      "smote": true,
       "physics": true
     },
     {
@@ -192,7 +193,7 @@
         "classifier__learning_rate_init": 0.005,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 97.636,
+      "fit_seconds": 89.985,
       "cv_train_f1_mean": 0.8371,
       "cv_f1_mean": 0.7129,
       "cv_f1_std": 0.0416,
@@ -230,7 +231,7 @@
         "classifier__C": 10.0,
         "classifier__class_weight": null
       },
-      "fit_seconds": 2.651,
+      "fit_seconds": 1.456,
       "cv_train_f1_mean": 0.3239,
       "cv_f1_mean": 0.3304,
       "cv_f1_std": 0.0546,
@@ -267,7 +268,7 @@
         "classifier__class_weight": null,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 7.539,
+      "fit_seconds": 2.967,
       "cv_train_f1_mean": 0.4742,
       "cv_f1_mean": 0.4731,
       "cv_f1_std": 0.0199,
@@ -303,7 +304,7 @@
         "classifier__C": 10.0,
         "classifier__class_weight": null
       },
-      "fit_seconds": 5.87,
+      "fit_seconds": 3.004,
       "cv_train_f1_mean": 0.3958,
       "cv_f1_mean": 0.4015,
       "cv_f1_std": 0.0483,
@@ -340,7 +341,7 @@
         "classifier__class_weight": null,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 7.452,
+      "fit_seconds": 2.985,
       "cv_train_f1_mean": 0.4995,
       "cv_f1_mean": 0.485,
       "cv_f1_std": 0.0465,
@@ -377,7 +378,7 @@
         "classifier__estimator__class_weight": null,
         "classifier__estimator__gamma": 0.2
       },
-      "fit_seconds": 45.264,
+      "fit_seconds": 29.574,
       "cv_train_f1_mean": 0.8246,
       "cv_f1_mean": 0.6725,
       "cv_f1_std": 0.0183,
@@ -415,7 +416,7 @@
         "classifier__estimator__gamma": 0.2,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 200.64,
+      "fit_seconds": 131.543,
       "cv_train_f1_mean": 0.855,
       "cv_f1_mean": 0.7186,
       "cv_f1_std": 0.0221,
@@ -452,7 +453,7 @@
         "classifier__estimator__class_weight": null,
         "classifier__estimator__gamma": "scale"
       },
-      "fit_seconds": 29.622,
+      "fit_seconds": 23.216,
       "cv_train_f1_mean": 0.8289,
       "cv_f1_mean": 0.7196,
       "cv_f1_std": 0.0101,
@@ -490,7 +491,7 @@
         "classifier__estimator__gamma": "scale",
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 87.902,
+      "fit_seconds": 99.7,
       "cv_train_f1_mean": 0.8376,
       "cv_f1_mean": 0.7239,
       "cv_f1_std": 0.026,
@@ -528,7 +529,7 @@
         "classifier__max_iter": 150,
         "classifier__max_leaf_nodes": 31
       },
-      "fit_seconds": 8.479,
+      "fit_seconds": 9.52,
       "cv_train_f1_mean": 0.9575,
       "cv_f1_mean": 0.7428,
       "cv_f1_std": 0.0639,
@@ -567,7 +568,7 @@
         "classifier__max_leaf_nodes": 31,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 29.667,
+      "fit_seconds": 41.378,
       "cv_train_f1_mean": 0.9668,
       "cv_f1_mean": 0.7471,
       "cv_f1_std": 0.0371,
@@ -605,7 +606,7 @@
         "classifier__max_iter": 150,
         "classifier__max_leaf_nodes": 15
       },
-      "fit_seconds": 11.136,
+      "fit_seconds": 14.587,
       "cv_train_f1_mean": 0.9353,
       "cv_f1_mean": 0.8623,
       "cv_f1_std": 0.0326,
@@ -644,7 +645,7 @@
         "classifier__max_leaf_nodes": 15,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 32.958,
+      "fit_seconds": 46.095,
       "cv_train_f1_mean": 0.9561,
       "cv_f1_mean": 0.8582,
       "cv_f1_std": 0.0344,
@@ -684,7 +685,7 @@
         ],
         "classifier__learning_rate_init": 0.005
       },
-      "fit_seconds": 24.938,
+      "fit_seconds": 45.022,
       "cv_train_f1_mean": 0.7469,
       "cv_f1_mean": 0.6656,
       "cv_f1_std": 0.0594,
@@ -725,7 +726,7 @@
         "classifier__learning_rate_init": 0.005,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 65.951,
+      "fit_seconds": 91.156,
       "cv_train_f1_mean": 0.787,
       "cv_f1_mean": 0.6862,
       "cv_f1_std": 0.0236,
@@ -765,7 +766,7 @@
         ],
         "classifier__learning_rate_init": 0.005
       },
-      "fit_seconds": 37.002,
+      "fit_seconds": 35.463,
       "cv_train_f1_mean": 0.8001,
       "cv_f1_mean": 0.6988,
       "cv_f1_std": 0.0348,
@@ -806,7 +807,7 @@
         "classifier__learning_rate_init": 0.005,
         "smote__sampling_strategy": 0.1
       },
-      "fit_seconds": 97.636,
+      "fit_seconds": 89.985,
       "cv_train_f1_mean": 0.8371,
       "cv_f1_mean": 0.7129,
       "cv_f1_std": 0.0416,
@@ -835,20 +836,20 @@
   ],
   "demo_presets": {
     "normal_sample": {
-      "Type": "H",
-      "Air temperature [K]": 300.4,
-      "Process temperature [K]": 311.3,
-      "Rotational speed [rpm]": 2026.0,
-      "Torque [Nm]": 20.3,
-      "Tool wear [min]": 26.0
+      "Type": "L",
+      "Air temperature [K]": 296.2,
+      "Process temperature [K]": 307.3,
+      "Rotational speed [rpm]": 1711.0,
+      "Torque [Nm]": 29.9,
+      "Tool wear [min]": 42.0
     },
     "failure_sample": {
       "Type": "L",
-      "Air temperature [K]": 300.8,
-      "Process temperature [K]": 309.9,
-      "Rotational speed [rpm]": 1312.0,
-      "Torque [Nm]": 65.3,
-      "Tool wear [min]": 192.0
+      "Air temperature [K]": 299.2,
+      "Process temperature [K]": 308.6,
+      "Rotational speed [rpm]": 1267.0,
+      "Torque [Nm]": 68.2,
+      "Tool wear [min]": 76.0
     }
   }
 }

@@ -202,7 +202,7 @@ def _render_comparison_tab(metrics_report: dict[str, Any]) -> None:
     if metrics_report.get("experiments"):
         st.subheader("Deney: SMOTE ve fiziksel sütunlar (Test F1)")
         st.caption(
-            "Her model 4 koşulda eğitildi. CV F1'i en yüksek koşul seçildi."
+            "Her model 4 koşulda eğitildi. Test F1'i en yüksek koşul seçildi."
         )
         st.dataframe(build_experiment_matrix(metrics_report), hide_index=True, width="stretch")
         deney_plot = PLOTS_DIR / "deney_karsilastirma.png"

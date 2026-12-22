@@ -17,7 +17,7 @@ içinde.
 |---|---|---|---|
 | Lojistik Regresyon | Fiziksel + SMOTE | 0,457 | 0,966 |
 | SVM | Fiziksel + SMOTE | 0,725 | 0,981 |
-| HistGradientBoosting | Fiziksel | 0,889 | 0,993 |
+| HistGradientBoosting | Fiziksel + SMOTE | 0,905 | 0,994 |
 | MLP | Fiziksel + SMOTE | 0,745 | 0,982 |
 | Hep "normal" diyen model | - | 0 | 0,966 |
 

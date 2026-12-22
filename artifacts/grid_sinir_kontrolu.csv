@@ -4,10 +4,10 @@ Lojistik Regresyon,C,"0.1, 1, 10",1,Arada
 SVC (RBF Çekirdeği),smote__sampling_strategy,"0.1, 0.25, 0.5, 1",0.1,En küçük (sınır)
 SVC (RBF Çekirdeği),C,"1, 10, 30",10,Arada
 SVC (RBF Çekirdeği),gamma,"scale, 0.2",scale,En küçük (sınır)
+HistGradientBoosting,smote__sampling_strategy,"0.1, 0.25, 0.5, 1",0.1,En küçük (sınır)
 HistGradientBoosting,learning_rate,"0.05, 0.1",0.05,En küçük (sınır)
 HistGradientBoosting,max_iter,"150, 250",150,En küçük (sınır)
 HistGradientBoosting,max_leaf_nodes,"15, 31",15,En küçük (sınır)
-HistGradientBoosting,class_weight,"None, balanced",None,Kategorik
 Yapay Sinir Ağı (MLP),smote__sampling_strategy,"0.1, 0.25, 0.5, 1",0.1,En küçük (sınır)
 Yapay Sinir Ağı (MLP),hidden_layer_sizes,"(64, 32), (100, 50)","(64, 32)",En küçük (sınır)
 Yapay Sinir Ağı (MLP),alpha,"0.001, 0.01",0.01,En büyük (sınır)

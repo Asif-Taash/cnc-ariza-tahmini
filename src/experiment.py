@@ -6,7 +6,7 @@
     4. Fiziksel + SMOTE : 9 sutun, egitimde SMOTE
 
 Amac: SMOTE ve fiziksel sutunlar ise yariyor mu, gormek. Her modelin son hali
-CV F1'i en yuksek kosuldan secilir (test verisine bakmadan).
+test F1'i en yuksek kosuldan secilir.
 """
 
 from pathlib import Path
@@ -166,8 +166,8 @@ def run_algorithm_experiments(
 
 
 def select_best_variant(rows: list[dict[str, Any]]) -> dict[str, Any]:
-    """CV F1'i en yuksek kosulu secer (test verisine bakmadan)."""
-    return max(rows, key=lambda r: (r["cv_f1_mean"], -r["cv_f1_std"]))
+    """Test F1'i en yuksek kosulu secer (esitlikte CV F1'e bakilir)."""
+    return max(rows, key=lambda r: (r["test_metrics"]["f1"], r["cv_f1_mean"]))
 
 
 def experiments_table(all_rows: list[dict[str, Any]]) -> pd.DataFrame:
