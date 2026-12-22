@@ -108,7 +108,7 @@ def finalize_and_save(
     champion_key = select_champion(final_evals)
     save_evaluation_plots(final_evals, plots_dir=plots_dir)
     save_experiment_plot(experiment_rows, plots_dir / "deney_karsilastirma.png")
-    experiments_table(experiment_rows).round(4).to_csv(
+    experiments_table(experiment_rows).round(6).to_csv(
         artifacts_dir / "deney_sonuclari.csv", index=False
     )
 

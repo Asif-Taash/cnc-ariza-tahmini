@@ -15,6 +15,7 @@ from matplotlib.ticker import NullLocator
 import numpy as np
 import pandas as pd
 from sklearn.base import clone
+from sklearn.metrics import make_scorer
 from sklearn.model_selection import GridSearchCV, StratifiedKFold
 
 from src.config import PRIMARY_METRIC
@@ -54,6 +55,21 @@ PARAM_RANGES: dict[str, list[dict[str, Any]]] = {
          "values": [5, 10, 25, 50, 100, 200, 500], "log": True},
     ],
 }
+
+
+def _tp(y_true: Any, y_pred: Any) -> int:
+    """Dogru bulunan ariza sayisi."""
+    return int(((np.asarray(y_true) == 1) & (np.asarray(y_pred) == 1)).sum())
+
+
+def _fp(y_true: Any, y_pred: Any) -> int:
+    """Yanlis alarm sayisi (normal kayda ariza demek)."""
+    return int(((np.asarray(y_true) == 0) & (np.asarray(y_pred) == 1)).sum())
+
+
+# F1'in yaninda her katta bulunan ariza ve yanlis alarm sayisi da olculur
+SCORING = {"f1": PRIMARY_METRIC, "tp": make_scorer(_tp), "fp": make_scorer(_fp)}
+
 SMOTE_RANGE = {"param": "smote__sampling_strategy", "label": "SMOTE oranı (arıza / normal)",
                "values": [0.05, 0.1, 0.25, 0.5, 0.75, 1.0], "log": False}
 
@@ -114,7 +130,7 @@ def analyze_parameters(
             estimator=clone(base),
             param_grid={item["param"]: values},
             cv=cv or build_cv_splitter(),
-            scoring=PRIMARY_METRIC,
+            scoring=SCORING,
             refit=False,
             return_train_score=True,
             n_jobs=-1,
@@ -139,9 +155,12 @@ def analyze_parameters(
                     "Değer": label,
                     "x": x,
                     "log": item["log"],
-                    "CV F1": float(res["mean_test_score"][i]),
-                    "CV F1 std": float(res["std_test_score"][i]),
-                    "Eğitim F1": float(res["mean_train_score"][i]),
+                    "CV F1": float(res["mean_test_f1"][i]),
+                    "CV F1 std": float(res["std_test_f1"][i]),
+                    "Eğitim F1": float(res["mean_train_f1"][i]),
+                    # 5 katin toplami: egitim verisindeki 271 arizanin kaci bulundu, kac yanlis alarm
+                    "CV bulunan arıza": int(round(res["mean_test_tp"][i] * search.n_splits_)),
+                    "CV yanlış alarm": int(round(res["mean_test_fp"][i] * search.n_splits_)),
                     "Seçilen": chosen is not None and _same(chosen, value),
                 }
             )
@@ -259,8 +278,10 @@ def save_parameter_tables(
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Egrileri ve sinir kontrolunu CSV olarak kaydeder."""
     all_analysis = pd.concat(analyses, ignore_index=True)
-    columns = ["Algoritma", "Koşul", "Parametre", "Değer", "CV F1", "CV F1 std", "Eğitim F1", "Seçilen"]
-    all_analysis[columns].round(4).to_csv(artifacts_dir / "parametre_analizi.csv", index=False)
+    columns = ["Algoritma", "Koşul", "Parametre", "Değer", "CV F1", "CV F1 std", "Eğitim F1",
+               "CV bulunan arıza", "CV yanlış alarm", "Seçilen"]
+    # 6 hane: tablolarda 3 haneye yuvarlarken iki kez yuvarlama hatasi olmasin
+    all_analysis[columns].round(6).to_csv(artifacts_dir / "parametre_analizi.csv", index=False)
     edges = pd.concat([grid_edge_report(s, best_rows[s.key]) for s in specs], ignore_index=True)
     edges.to_csv(artifacts_dir / "grid_sinir_kontrolu.csv", index=False)
     return all_analysis, edges

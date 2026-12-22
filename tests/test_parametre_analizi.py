@@ -44,6 +44,9 @@ def test_analysis_uses_only_training_cv_and_marks_chosen_value(tmp_path) -> None
     n_values = len(PARAM_RANGES[spec.key][0]["values"]) + len(SMOTE_RANGE["values"])
     assert len(analysis) == n_values
     assert analysis["CV F1"].between(0, 1).all()
+    # Bulunan ariza ve yanlis alarm sayilari 5 katin toplami
+    assert analysis["CV bulunan arıza"].between(0, int(y_train.sum())).all()
+    assert analysis["CV yanlış alarm"].between(0, int((y_train == 0).sum())).all()
     # Her egride secilen deger tam bir kez isaretlenir
     assert analysis.groupby("Parametre")["Seçilen"].sum().eq(1).all()
 
